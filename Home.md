@@ -20,9 +20,12 @@ Redis 서버를 각 기능별로 분리시켜 효율적인 메모리 관리의 �
 ### 3. Mysql
 ◼️ MySQL : [Compact] 1vCPU, 2GB Mem, 50GB Disk
 
-### 4. Docker
+### 4. Docker  
+설명추가  
 
-### 5. Github Action
+### 5. Github Action  
+설명추가  
+
 
 <br>
 
