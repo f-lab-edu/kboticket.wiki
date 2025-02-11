@@ -17,19 +17,19 @@
 
 ### 2. Redis  
 Redis 서버를 각 기능별로 분리시켜 효율적인 메모리 관리의 효율을 높입니다.  
-    
-` ▪️ Login token 저장소 : [Compact] 1vCPU, 2GB Mem, 50GB Disk   `
    
 ` ▪️ 좌석 정보 저장소 : [Compact] 1vCPU, 2GB Mem, 50GB Disk  `
 
-### 3. Mysql. 
+### 3. Mysql 
 ` ▪️ MySQL : [Compact] 1vCPU, 2GB Mem, 50GB Disk`
 
 ### 4. Docker  
-설명추가  
+애플리케이션 서비스들이 컨테이너로 분리되어 운영되며, 각 구성 요소는 독립적으로 관리됩니다. 이를 통해 환경 격리 및 배포 효율성이 극대화됩니다.
 
 ### 5. Github Action  
-설명추가 
+- 코드 푸시 시 자동으로 테스트 및 빌드가 진행
+- Docker 컨테이너 이미지 빌드 후 배포 자동화
+- 안정적인 애플리케이션 배포를 보장
  
 ---
 
@@ -47,11 +47,7 @@ Redis 서버를 각 기능별로 분리시켜 효율적인 메모리 관리의 �
 ▪️ remove : 파일 삭제  
 
 
-
-
-
-
-<br><br><br>
+---
 
 ## Git 브랜치 전략
 Git Flow를 사용하여 브랜치를 관리합니다.  
